@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ Accordion</title>
+ 
+<style>
+    /* Remove bullet points and spacing */
+    .collapsible-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        max-width: 600px;
+        font-family: Arial, sans-serif;
+    }
+ 
+    /* Each FAQ item wrapped in a div */
+    .faq-item {
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        margin-bottom: 10px;
+        overflow: hidden;
+    }
+ 
+    /* Hide checkbox */
+    .faq-item input {
+        display: none;
+    }
+ 
+    /* Question header */
+    .faq-question {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px;
+        cursor: pointer;
+        background: #f9f9f9;
+        font-size: 18px;
+        font-weight: bold;
+    }
+ 
+    /* Down arrow using span */
+    .faq-question span {
+        font-size: 20px;
+        transition: transform 0.3s ease;
+    }
+ 
+    /* Answer hidden by default */
+    .faq-answer {
+        display: none;
+        padding: 15px;
+        background: #fff;
+        border-top: 1px solid #eee;
+    }
+ 
+    /* Show answer when checkbox is checked */
+    .faq-item input:checked + label + .faq-answer {
+        display: block;
+    }
+ 
+    /* Rotate arrow when open */
+    .faq-item input:checked + label span {
+        transform: rotate(180deg);
+    }
+</style>
+</head>
+<body>
+ 
+<ul class="collapsible-list">
+ 
+    <li class="faq-item">
+        <div>
+            <input type="checkbox" id="faq1">
+            <label for="faq1" class="faq-question">
+                What payment methods do you accept?
+                <span>▼</span>
+            </label>
+            <div class="faq-answer">
+                We accept credit cards (Visa, MasterCard, American Express) and PayPal.
+            </div>
+        </div>
+    </li>
+ 
+    <li class="faq-item">
+        <div>
+            <input type="checkbox" id="faq2">
+            <label for="faq2" class="faq-question">
+                How long does shipping take?
+                <span>+</span>
+            </label>
+            <div class="faq-answer">
+                Shipping usually takes 3 - 5 business days.
+            </div>
+        </div>
+    </li>
+ 
+</ul>
+ 
+</body>
+</html>

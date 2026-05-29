@@ -1,0 +1,115 @@
+ *{
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      background-color: #4b4b6b;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 420px;
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 30px 25px;
+      text-align: center;
+    }
+    .success {
+      width: 80px;
+      height: 80px;
+      background: #2aad49;
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 40px;
+      margin: 0 auto 20px;
+    }
+
+    h1 {
+      font-size: 24px;
+      color: #222;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 18px;
+      color: #666;
+      margin-bottom: 25px;
+      font-weight: normal;
+    }
+
+    .details {
+      background: #f7f9fc;
+      border-radius: 12px;
+      padding: 18px;
+      text-align: left;
+      margin-bottom: 25px;
+    }
+
+    .details p {
+      display: flex;
+      justify-content: space-between;
+      margin: 12px 0;
+      font-size: 15px;
+      color: #444;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 8px;
+    }
+
+    .details p:last-child {
+      border-bottom: none;
+    }
+
+    .label {
+      font-weight: bold;
+      color: #333;
+    }
+
+    .text {
+      color: #2aad49;
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      width: 100%;
+      background: #2aad49;
+      color: white;
+      text-decoration: none;
+      padding: 14px;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: bold;
+      transition: 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #23963d;
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 25px 18px;
+      }
+
+      h1 {
+        font-size: 20px;
+      }
+
+      .details p {
+        font-size: 14px;
+        flex-direction: column;
+        gap: 4px;
+      }
+    }
